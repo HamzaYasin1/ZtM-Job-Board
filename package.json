@@ -13,12 +13,12 @@
     "tachyons": "^4.9.1"
   },
   "scripts": {
-    "start": "node initiate && node initiate && npm-run-all -p watch-css start-js",
+    "start": "node init && node initiate && node initiate && npm-run-all -p watch-css start-js",
     "watch-css": "npm run build-css && node-sass-chokidar ./src/ --output ./src/ --output-style compressed --watch --recursive",
-    "start-js": "node initiate && node initiate && react-scripts start",
-    "build": "node initiate && node initiate && npm-run-all build-css build-js",
-    "build-css": "node initiate && node initiate && node-sass-chokidar ./src/ --output ./src/ --output-style compressed",
-    "build-js": "node initiate && node initiate && react-scripts build",
+    "start-js": "node init && node initiate && node initiate && react-scripts start",
+    "build": "node init && node initiate && node initiate && npm-run-all build-css build-js",
+    "build-css": "node init && node initiate && node initiate && node-sass-chokidar ./src/ --output ./src/ --output-style compressed",
+    "build-js": "node init && node initiate && node initiate && react-scripts build",
     "postbuild": "mv ./build/favicons/* ./build/ && rm -r ./build/favicons",
     "test": "react-scripts test --env=jsdom",
     "deploy": "gh-pages -d build"
